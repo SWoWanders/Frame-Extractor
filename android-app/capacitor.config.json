@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.frameextractor",
+  "appName": "Frame Extractor",
+  "webDir": "www",
+  "backgroundColor": "#0F1115",
+  "android": {
+    "allowMixedContent": false
+  }
+}
